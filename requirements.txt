@@ -1,0 +1,9 @@
+tf-keras 
+tensorflow
+transformers 
+sentence-transformers 
+streamlit 
+PyMuPDF 
+scikit-learn 
+chromadb 
+fpdf
